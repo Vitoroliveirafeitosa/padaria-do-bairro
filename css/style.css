@@ -1,0 +1,77 @@
+/* seletor {Dentro das chaves usaremos a propriedade: valor;} */
+/* tag */
+
+@import url('https://fonts.googleapis.com/css2?family=Noto+Sans:ital,wght@0,100..900;1,100..900&display=swap');
+
+body {
+      font-family: "Noto Sans", sans-serif;
+}
+
+h1 {
+      color: rgb(255, 255, 255);
+      font-family: "Raleway", sans-serif;
+      font-size: 40px;
+      background-color: rgb(204, 153, 58);
+      border-radius: 100px;
+      width: 400px;
+      margin: 0 auto;
+
+
+}
+
+.header {
+      background-color: burlywood;
+      text-align: center;
+      background-image: url(https://www.acasaencantada.com.br/wp-content/uploads/2021/05/pao2.jpg);
+      background-size: cover;
+}
+
+.logo {
+      border-radius: 100%;
+      transform: translateY(20px);
+      width: 15%;
+}
+
+.space-around {
+
+      justify-content: center;
+      display: flex;
+      padding-left: 30px;
+      gap: 50px;
+      font-size: 20px;
+      text-decoration: none;
+      background-color: rgb(133, 82, 46);
+      padding: 10px;
+
+
+
+
+}
+
+.teste {
+      text-decoration: none;
+}
+
+a:hover {
+      background-color: rgb(235, 217, 185);
+      padding: 5px;
+      border-radius: 20px;
+
+}
+
+a {
+      text-decoration: none;
+      color: rgb(255, 255, 255);
+      font-weight: bold;
+}
+
+.conteudo {
+  background: white;
+  padding: 50px;
+  text-align: center;
+}
+
+.testinhozao{
+      background-color: aliceblue;
+      color: aqua;
+}

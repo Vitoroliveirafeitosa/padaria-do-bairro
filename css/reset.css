@@ -1,0 +1,12 @@
+/* Seletor * é um seletor global que é usado para fazer o reset da página */
+*{
+/* Dentro do bloco de chaves iremos usar 
+propriedade: valor; */
+margin: 0;
+/* Estamos zerando toda margem do site */
+padding: 0;
+/* É o espaçamento interno da tag */
+box-sizing: border-box;
+/* Calcula de forma inteligente o estilo */
+
+}

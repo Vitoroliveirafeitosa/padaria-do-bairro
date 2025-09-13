@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pedidos</title>
+</head>
+
+<body>
+    <header><a href="./index.html">🏠Início</a></header>
+    
+        <main>
+            <h1>
+                Formulário de Pedidos Especiais
+            </h1>
+            <section>
+                <form>
+                    <fieldset>
+                        <h3>Dados do Cliente:</h3>
+                        <label>👤 Nome completo <input type="text" required></label>
+
+                        <br><br>
+                        <label>📞 Telefone <input type="tel" pattern="\(\d{2}\)\s\d{4,5}-\d{4}"
+                                placeholder="(11) 98765-4321" maxlength="15" required></label>
+
+                        <br><br>
+                        <label>📧 Email <input type="email" name="" id="">
+                        </label>
+                    </fieldset>
+                    <br>
+            </section>
+
+            <section>
+                <fieldset>
+                    <h3>Detalhes do Pedido:</h3>
+                    <label>🍰 Tipo de produto:<br>
+                        <input type="radio" name="clique"> Bolo
+                        <input type="radio" name="clique"> Torta
+                        <input type="radio" name="clique"> Salgado</label>
+                    <input type="radio" name="clique">
+                    <br><br>
+
+                    <label>🍫 Sabor/Recheio: <br>
+                        <select>
+                            <option value="">Chocolate</option>
+                            <option value="">Morango</option>
+                            <option value="">Baunilha</option>
+                        </select></label>
+                    <br><br>
+                    <label>📏 Tamanho:<br>
+                        <input type="radio" name="clique"> Pequeno
+                        <input type="radio" name="clique"> Médio
+                        <input type="radio" name="clique"> Grande</label>
+                    <br><br>
+                    <label>📅 Data de entrega <BR><input type="date" name="" id=""></label>
+                </fieldset>
+                <br><br>
+            </section>
+
+            <section>
+                <h3>Informações Adicionais:</h3>
+
+                <fieldset><label>📝 Observações especiais <br><textarea
+                            placeholder="Digite aqui ..."></textarea></label>
+                    <label>
+                        <br>💵 Orçamento máximo
+                        <br>
+                        <input type="number" placeholder="Somente números">
+                    </label>
+                    <input type="button" value="Enviar">
+                </fieldset>
+            </section>
+
+
+
+            </form>
+        </main>
+    </section>
+</body>
+
+</html>
